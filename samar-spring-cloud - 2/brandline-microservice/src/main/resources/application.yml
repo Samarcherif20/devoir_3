@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: brandline-microservice
+  datasource:
+    url: 'jdbc:h2:mem:brandlinedb'
+  h2:
+    console:
+     enabled: true
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+  cloud:
+    config:
+      enabled: false
+    discovery:
+      enabled: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+  endpoint:
+    health:
+      show-details: always
+  server:
+    port: 8080
+  security:
+    enabled: false
